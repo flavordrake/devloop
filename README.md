@@ -29,6 +29,7 @@ This repo is also the `flavordrake` marketplace (`.claude-plugin/marketplace.jso
 | `issue` | File an issue from conversation (GitHub or a local backlog) |
 | `doc-parity` | Compare code to docs and docs to code before a release |
 | `release` | Version bump, changelog, tag, publish |
+| `release-burndown` | Remaining release work: closed versus found a day, a forecast or "not converging", the top issues |
 | `agent-trace` | Opt-in TRACE protocol for recording a development arc |
 
 ## Agents

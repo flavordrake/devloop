@@ -1,13 +1,20 @@
 {
   "name": "devloop",
-  "version": "0.4.8",
+  "version": "0.5.0",
   "description": "Stack-neutral SDLC toolchain — cycle, spec-develop, develop, integrate, release, via a repo-declared gate contract",
   "author": {
     "name": "flavordrake"
   },
   "license": "Apache-2.0",
   "homepage": "https://github.com/flavordrake/devloop",
-  "keywords": ["sdlc", "tdd", "agents", "development", "automation", "cycle"],
+  "keywords": [
+    "sdlc",
+    "tdd",
+    "agents",
+    "development",
+    "automation",
+    "cycle"
+  ],
   "skills": "./skills/",
   "hooks": "./hooks.json"
 }
